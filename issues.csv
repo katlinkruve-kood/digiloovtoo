@@ -1,0 +1,135 @@
+﻿Nr,Etapp,Silt,Pealkiri,Mida teha,"Valmis, kui"
+1,0. Ettevalmistus,Git ja GitHub,T001 Loo GitHubi konto,"Ava github.com ja loo konto (kui sul veel pole). Kasuta kooli e-posti või vanema luba. Pane kasutajanimeks midagi, mida ei häbene.",Sa näed oma GitHubi profiililehte.
+2,0. Ettevalmistus,Git ja GitHub,T002 Loo meeskonna hoidla (repo) unicorn-squad,"Üks meeskonnaliige vajutab New repository, paneb nimeks unicorn-squad, märgib Add a README file ja valib Public.",Hoidla on olemas ja selles on README.md.
+3,0. Ettevalmistus,Git ja GitHub,T003 Lisa meeskonnakaaslased hoidlasse,Hoidlas: Settings → Collaborators → Add people. Lisa kõik meeskonnaliikmed nende kasutajanime järgi. Igaüks võtab kutse vastu.,Kõik meeskonnaliikmed saavad hoidlasse muudatusi teha.
+4,0. Ettevalmistus,Tööriistad,T004 Installi VS Code,"Lae alla Visual Studio Code (code.visualstudio.com) ja installi. Ava see ja vaata, kus on vasakul failide ikoon.",VS Code avaneb ja sa näed tervituslehte.
+5,0. Ettevalmistus,Tööriistad,T005 Lisa VS Code'i Live Server,VS Code'is: Extensions (ruudukujuline ikoon) → otsi Live Server → Install. See näitab lehte brauseris ja värskendab ise.,Live Server on paigaldatud.
+6,0. Ettevalmistus,Git ja GitHub,T006 Klooni hoidla oma arvutisse,Kopeeri hoidla aadress (Code-nupp). VS Code'is: Ctrl+Shift+P → Git: Clone → aadress → vali kaust. Või kasuta GitHub Desktopi.,Hoidla kaust on sinu arvutis ja avatud VS Code'is.
+7,0. Ettevalmistus,Git ja GitHub,T007 Loo kaustastruktuur,"Loo hoidlas failid ja kaustad: index.html, css/style.css, js/app.js, js/data.js, img/. Kaustade loomiseks kirjuta fail nimega css/style.css, siis tekib kaust ise.",Failipuu näeb VS Code'is välja nagu eespool kirjeldatud.
+8,0. Ettevalmistus,Git ja GitHub,T008 Tee esimene commit ja push,"Kirjuta index.html sisse üks rida teksti, vali Source Control → kirjuta commit-sõnum (nt 'Lisa esimene fail') → Commit → Sync/Push.",Muudatus on GitHubis veebis nähtav.
+9,0. Ettevalmistus,Git ja GitHub,T009 Loo oma haru (branch) ja tee seal muudatus,"Loo haru nimega feature/minu-nimi, tee README-sse üks muudatus ja push. Haru on sinu töökoht, mis ei sega teisi.",GitHubis on sinu haru ja sinna tehtud commit.
+10,0. Ettevalmistus,Git ja GitHub,T010 Tee esimene Pull Request,"GitHubis vali Compare & pull request, kirjuta lühike kirjeldus ja küsi kaaslaselt ülevaatust. Kaaslane vaatab ja vajutab Merge.",Sinu muudatus on põhiharus (main).
+11,0. Ettevalmistus,Git ja GitHub,T011 Kirjuta meeskonna reeglid (TÖÖREEGLID.md),"Pane kirja: kes vaatab Pull Requestid üle, kuidas commit'e nimetada (lühike ja selge), et keegi ei kirjuta otse main-harusse.",Fail on hoidlas ja kõik on seda lugenud.
+12,0. Ettevalmistus,Git ja GitHub,T012 Seadista GitHub Projects tahvel,"Hoidlas: Projects → New project → Board. Tulpadeks Todo, Doing, Done. Lisa tahvlile kõik taskid.",Tahvel on olemas ja taskid on Todo-tulbas.
+13,1. Planeerimine ja disain,Disain ja planeerimine,T013 Uuri Unicorn Squadi ametlikku kodulehte,"Ava unicornsquad.ee. Kirjuta 5 lauset: kellele see mõeldud on, millised värvid ja pildid seal on, kuidas leht kõlab (tõsine või mänguline).",Märkmed on hoidlas fail doc/uuring.md.
+14,1. Planeerimine ja disain,Disain ja planeerimine,T014 Kirjelda kolm rolli,"Kirjuta doc/rollid.md sisse kolm lühikest lõiku: administraator, juhendaja, õpilane. Kes nad on ja mida nad keskkonnas teevad.",Iga rolli kohta on vähemalt 3 lauset.
+15,1. Planeerimine ja disain,Disain ja planeerimine,T015 Kirjuta õpilase kasutajalood,"Kirjuta 5 lauset kujul 'Mina õpilasena tahan ..., et ...'. Mõtle: sammud, pildid, enda tööd, tagasiside, märgid.",Fail doc/kasutajalood.md sisaldab õpilase 5 lugu.
+16,1. Planeerimine ja disain,Disain ja planeerimine,T016 Kirjuta juhendaja kasutajalood,"Sama mis õpilasel, aga juhendajale: grupid, kinnitamine, tagasiside, kast ja logistika. 5 lauset.",Juhendaja 5 lugu on failis.
+17,1. Planeerimine ja disain,Disain ja planeerimine,T017 Kirjuta administraatori kasutajalood,"Administraator loob kontod, muudab tunde, määrab rotatsiooni. 5 lauset.",Administraatori 5 lugu on failis.
+18,1. Planeerimine ja disain,Disain ja planeerimine,T018 Joonista lehestiku puu,"Paberil või Draw.io-s: avaleht → kolm rolli → nende lehed (nt õpilasel Minu kursus, Grupi tööd, Minu mapp). Tee pilt ja pane hoidlasse.",Pilt doc/lehestik.png on hoidlas.
+19,1. Planeerimine ja disain,Disain ja planeerimine,T019 Joonista esilehe visand,"Paberil: kus on pealkiri, pilt, sisselogimisvorm, link ametlikule lehele. Tee pilt ja lisa hoidlasse.",Visand on pildina hoidlas.
+20,1. Planeerimine ja disain,Disain ja planeerimine,T020 Joonista õpilase vaate visand,"Paberil: ülemine riba, tunnikaardid, edenemisriba. Ära joonista ilusat, joonista selgelt.",Visand on hoidlas.
+21,1. Planeerimine ja disain,Disain ja planeerimine,T021 Joonista juhendaja vaate visand,"Paberil: sakid (Grupid, Tunnid, Logistika), gruppide tabel, kinnitamise nupud.",Visand on hoidlas.
+22,1. Planeerimine ja disain,Disain ja planeerimine,T022 Joonista administraatori vaate visand,"Paberil: sakid (Tunnid, Rotatsioon, Logistika), tabel pakkidega.",Visand on hoidlas.
+23,1. Planeerimine ja disain,Disain ja planeerimine,T023 Vali värvipalett,"Vali 5 värvi (põhivärv, tume, hele, kaks aktsenti). Kirjuta nende koodid (#5B4A78 jne). Kontrolli, et tekst ja taust on hästi loetavad.",Fail doc/varvid.md sisaldab 5 koodi ja nende nimesid.
+24,1. Planeerimine ja disain,Disain ja planeerimine,T024 Vali font ja logo,Vali üks font (Google Fonts) ja leia või joonista logo. Kirjuta nimi doc/varvid.md faili.,Font ja logo on valitud.
+25,1. Planeerimine ja disain,Disain ja planeerimine,T025 Joonista andmetabel,"Tabelina (paberil): mis andmeid vaja on? Tund (nimi, eesmärk), õpilane (nimi, kood), töö (õpilane, tund, pilt). Nool näitab, mis millega seotud.",Tabel on hoidlas pildina.
+26,2. HTML-i ja CSS-i alus,HTML,T026 Kirjuta index.html põhiraam,"Kirjuta <!DOCTYPE html>, <html lang=""et"">, <head> (meta charset, viewport, <title>) ja <body>. Pealkirjaks pane projekti nimi.",Brauseris avaneb tühi leht õige pealkirjaga tabil.
+27,2. HTML-i ja CSS-i alus,HTML,T027 Lisa lehe päis,"Body algusse <header> koos logo ja pealkirjaga. Lisa nupp 'Logi välja', mis jääb praegu peitu (hidden).",Päis on lehel näha.
+28,2. HTML-i ja CSS-i alus,HTML,T028 Lisa peasisu ala,"Loo <main id=""app""></main>. Kõik vaated joonistatakse hiljem sinna sisse JavaScriptiga.","Element on olemas, saad seda leida brauseri arendaja tööriistadest (F12)."
+29,2. HTML-i ja CSS-i alus,CSS,T029 Seo CSS-fail ja proovi,"Pane <head> sisse <link rel=""stylesheet"" href=""css/style.css"">. Kirjuta style.css sisse body { background: pink; } ja vaata, kas leht muutub. Siis kustuta roosa ära.",Brauseris muutus taust.
+30,2. HTML-i ja CSS-i alus,JavaScript,T030 Seo JS-fail ja proovi,"Pane body lõppu <script src=""js/app.js""></script>. Kirjuta app.js sisse console.log('tere'). Ava F12 → Console.",Konsoolis on sõna 'tere'.
+31,2. HTML-i ja CSS-i alus,CSS,T031 Loo värvimuutujad,"style.css algusse :root { --p: #5B4A78; ... } oma paletist. Kasuta edaspidi var(--p), mitte värvikoodi.",Kõik 5 värvi on :root all.
+32,2. HTML-i ja CSS-i alus,CSS,T032 Seadista font ja tekst,"Lisa Google Fontsi <link> ja pane body'le font-family. Sea body suurus 16px, pealkirjadele värv var(--pd).",Leht kasutab valitud fonti.
+33,2. HTML-i ja CSS-i alus,CSS,T033 Tee nuppude stiil (.btn),"Kirjuta .btn: taustavärv, valge tekst, ümardatud nurgad, padding. Lisa :hover. Proovi HTML-is <button class=""btn"">.",Nupp näeb ilus välja ja muutub hiirega peale minnes.
+34,2. HTML-i ja CSS-i alus,CSS,T034 Tee kaartide stiil (.card),"Kirjuta .card: valge taust, õhuke piire, ümardatud nurgad, padding. Proovi <div class=""card"">.",Kaart on lehel selgelt eristuv.
+35,2. HTML-i ja CSS-i alus,CSS,T035 Tee ruudustiku klass (.grid),"Kirjuta .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }. Pane sisse 3 kaarti.",Kaardid on kõrvuti ja kitsal ekraanil üksteise all.
+36,2. HTML-i ja CSS-i alus,CSS,T036 Tee lehe laius ja ääred,"Sea main max-width: 1100px, margin: 0 auto ja padding: 16px. Mobiilis ei tohi tekst servast kinni olla.",Sisu on keskel ja servas on tühja ruumi.
+37,3. Esileht ja sisselogimine,HTML,T037 Kirjuta esilehe pealkiri ja tutvustus,"Tee funktsioon home(), mis tagastab HTML-teksti: <h1>, lõik Unicorn Squadi kohta ja pilt. Kirjuta tekst oma sõnadega.","Esilehel on pealkiri, tutvustus ja pilt."
+38,3. Esileht ja sisselogimine,HTML,T038 Lisa viide ametlikule kodulehele,"home() sisse: <a href=""https://unicornsquad.ee"" rel=""noopener"">Ametlik koduleht →</a>.",Link avab ametliku lehe.
+39,3. Esileht ja sisselogimine,HTML,T039 Lisa kontaktikaart,Lisa home() lõppu kaart pealkirjaga 'Kontakt ja abi' ja viide ametlikule lehele.,Kaart on näha.
+40,3. Esileht ja sisselogimine,HTML,T040 Tee sisselogimisvorm,"Kaardis: <select> rolliga (Õpilane, Juhendaja, Administraator), <input> koodi jaoks ja nupp 'Sisene'. Anna igaühele id.",Vorm on esilehel näha.
+41,3. Esileht ja sisselogimine,JavaScript,T041 Pane demo-koodid andmesse,"js/data.js sees: const CODES = { adm: 'UNI-ADM', ins: 'UNI-JUH' }. Õpilaste koodid tulevad hiljem.",Muutuja on olemas ja konsoolis prinditav.
+42,3. Esileht ja sisselogimine,JavaScript,T042 Kirjuta funktsioon login(),"Loe rolli ja koodi väljadest, võrdle koodiga. Kui sobib, pane S.user = roll ja kutsu render(). Kasuta .toUpperCase(), et väike- või suurtäht ei loeks.",Õige koodiga sisenemine töötab.
+43,3. Esileht ja sisselogimine,JavaScript,T043 Näita veateadet vale koodi korral,"Kui kood ei sobi, näita väikest teadet 'Kood ei sobi valitud rolliga' (nt <p id=""viga"">).",Vale koodi puhul ilmub teade ja leht ei muutu.
+44,3. Esileht ja sisselogimine,JavaScript,T044 Kirjuta funktsioon logout(),Nupp 'Logi välja' nullib S.user ja kutsub render(). Nupp on nähtav ainult sisse logitud kasutajale.,Väljalogimine viib esilehele.
+45,3. Esileht ja sisselogimine,JavaScript,T045 Kirjuta render(),"render() vaatab S.user väärtust ja paneb #app sisse home(), adm(), ins() või stu() tulemuse. Tee tühjad adm(), ins(), stu() funktsioonid, mis tagastavad pealkirja.",Igal rollil on oma tühi vaade.
+46,3. Esileht ja sisselogimine,JavaScript,T046 Tee sakkide (tabs) komponent,"Kirjuta funktsioon tabs(list), mis tagastab nuppude rea. Klõps muudab S.tab ja kutsub render(). Aktiivne nupp on teise värviga.",Sakke saab klõpsata ja aktiivne on esile tõstetud.
+47,4. Andmed ja tunnid,JavaScript,T047 Loo andmeobjekt D,"js/data.js sisse: const D = { lessons: [], students: [], courses: [] }. Pane <script src=""js/data.js""> enne app.js-i.",D on konsoolis kirjutatav.
+48,4. Andmed ja tunnid,JavaScript,T048 Lisa kolm näidistundi,"D.lessons sisse 3 objekti: { id: 1, name: '...', goal: '...', tool: '...' }. Võta tunnid Unicorn Squadi käsiraamatust või mõtle ise.",D.lessons.length on 3.
+49,4. Andmed ja tunnid,JavaScript,T049 Lisa tundidele õpiväljundid,"Igale tunnile massiiv out: ['Oskan ...', 'Tean ...']. Vähemalt 2 väljundit tunni kohta. Alusta lause tegusõnaga.",Igal tunnil on out-massiiv.
+50,4. Andmed ja tunnid,JavaScript,T050 Lisa tundidele sammud,"Igale tunnile steps: [['Tee ...', '🔧'], ...]. 4–6 sammu, iga samm lühike lause ja emoji.",Igal tunnil on vähemalt 4 sammu.
+51,4. Andmed ja tunnid,JavaScript,T051 Lisa tundidele kategooriad,Lisa väli cat: 'Füüsika' | 'Elekter/elektroonika' | 'Droonid/robootika/programmeerimine' | 'Audio/visual' | 'Keskkond'.,Igal tunnil on kategooria.
+52,4. Andmed ja tunnid,JavaScript,T052 Loo kursused ja seo tunnid,"D.courses: [{ id: 'k1', name: '1. kursus' }, ...]. Igale tunnile lisa cid: 'k1'.",Kursused on olemas ja tunnid on nendega seotud.
+53,4. Andmed ja tunnid,JavaScript,T053 Lisa kolm näidisõpilast,"D.students: [{ id: 's1', name: 'Iti', code: 'UNI-ITI1', done: [] }, ...]. Kasuta väljamõeldud nimesid, mitte päris klassikaaslasi.",Kolm õpilast koos koodidega.
+54,4. Andmed ja tunnid,JavaScript,T054 Kirjuta abifunktsioonid,getLesson(id) ja getStudent(id): leiavad massiivist .find() abil õige objekti. Kontrolli konsoolis.,getLesson(1) tagastab esimese tunni.
+55,4. Andmed ja tunnid,HTML,T055 Tee tunnikaart,"Funktsioon lessonCard(l) tagastab kaardi: pealkiri, kategooria silt, eesmärk ja nupp 'Ava'.",Kaardi saab kutsuda ühe tunni kohta ja see näeb hea välja.
+56,4. Andmed ja tunnid,HTML,T056 Näita kõiki tunde ruudustikus,Funktsioon lessonGrid() käib kõik tunnid läbi (.map) ja paneb kaardid .grid sisse.,Kõik tunnid on lehel kaartidena.
+57,4. Andmed ja tunnid,HTML,T057 Tee tunni leht,"Funktsioon lessonPage(l): pealkiri, programm, eesmärk, õpiväljundite loend ja sammude loend.",Tunni leht näitab kõiki tunni andmeid.
+58,4. Andmed ja tunnid,JavaScript,T058 Ava tund kaardil klõpsates,"Nupp 'Ava' paneb S.lid = id ja kutsub render(). Tunni lehel on nupp '← Tagasi', mis nullib S.lid.",Kaardilt saab tundi avada ja tagasi tulla.
+59,4. Andmed ja tunnid,HTML,T059 Tee kursuste külgmenüü,"Funktsioon side(): iga kursus on <details>, sees tema tunnid nupuna. Klõps avab tunni.",Menüü näitab kursuseid ja tunde.
+60,5. Õpilase vaade,HTML,T060 Õpilase pealeht,"stu() näitab 'Tere, [nimi]!' ja sakke: Minu kursus, Grupi tööd, Minu mapp.",Õpilane näeb oma nime ja sakke.
+61,5. Õpilase vaade,JavaScript,T061 Sisene õpilase koodiga,"Täienda login(): kui roll on õpilane, otsi D.students seast sama koodiga õpilane ja pane S.user = { r: 'stu', id }.",Iti kood UNI-ITI1 viib Iti vaatesse.
+62,5. Õpilase vaade,JavaScript,T062 Märgi sammud tehtuks,Klõps sammul lisab/eemaldab selle numbri õpilase tk[lessonId] massiivist. Tehtud samm saab linnukese ja teise värvi.,Sammu klõpsamine märgib selle.
+63,5. Õpilase vaade,HTML,T063 Tee edenemisriba,"Funktsioon bar(p): <div> sees teine <div>, mille laius on p%. Näita protsenti läbitud sammudest tunnis.","Riba kasvab, kui sammud saavad tehtud."
+64,5. Õpilase vaade,JavaScript,T064 Tee tundide otsing,"Tekstiväli, mis filtreerib tunde nime järgi (.filter ja .includes) igal tähe vajutusel.","Kui kirjutad 'elek', jäävad ainult sobivad tunnid."
+65,5. Õpilase vaade,JavaScript,T065 Tee lemmiktunnid,Kaardil täht ★. Klõps lisab tunni id õpilase fav-massiivi. Lisa märkeruut 'Ainult lemmikud'.,Lemmikuid saab märkida ja filtreerida.
+66,5. Õpilase vaade,HTML,T066 Tee töö lisamise vorm,"Tunni lehe lõppu: tekstiväli töö nimele, <input type=""file"" accept=""image/*""> ja nupp 'Esita'.",Vorm on tunni lehel.
+67,5. Õpilase vaade,JavaScript,T067 Näita pildi eelvaadet,onchange peale loe fail FileReader'iga (readAsDataURL) ja näita <img>-s vormi all.,Valitud pilt ilmub vormi alla.
+68,5. Õpilase vaade,JavaScript,T068 Tee pilt väiksemaks,"Kasuta <canvas> elementi, et pilt oleks max 1000px lai. Siis salvesta canvas.toDataURL('image/jpeg', 0.8).",Suur foto muutub väiksemaks ja kiiremaks.
+69,5. Õpilase vaade,HTML,T069 Lisa enesetagasiside kolm küsimust,"Kolm tekstivälja: 'Mida tegin?', 'Mis õnnestus?', 'Milles vajasin abi?'. Pane need vormi.",Kolm küsimust on vormis.
+70,5. Õpilase vaade,JavaScript,T070 Salvesta töö,"Nupp 'Esita' lisab D.works massiivi objekti { sid, lid, title, img, self: [...], ok: false }. Näita teadet 'Töö esitatud, ootab juhendaja kinnitust'.",Töö on andmes ja ok on false.
+71,5. Õpilase vaade,HTML,T071 Tee 'Minu mapp',"Sakk näitab edenemise protsenti, omandatud oskusi (läbitud tundide õpiväljundid), märke ja õpilase enda töid.",Mapp näitab kõike õpilase kohta.
+72,5. Õpilase vaade,HTML,T072 Tee 'Grupi tööd',Näita ainult kinnitatud töid (ok === true) sama grupi õpilaste tööde seast.,Kinnitamata töid grupp ei näe.
+73,5. Õpilase vaade,JavaScript,T073 Lisa südamed ja kommentaarid,Kaardil ♥-nupp suurendab loendurit. Kommentaar: valiku algus (Mulle meeldis...) + tekst.,Teise töö alla saab anda südame ja kommenteerida.
+74,5. Õpilase vaade,JavaScript,"T074 Peida pilt, kui foto luba puudub","Õpilasel väli consent: true/false. Kui false, siis teiste õpilaste töödel näita pildi asemel tekstikasti 'Foto luba puudub'.",Laura (ilma loata) pilti teised ei näe.
+75,5. Õpilase vaade,HTML,T075 Näita teateid,"D.notices: { text, date, expires }. Näita kaarti ainult kehtivate teadetega (expires ≥ täna).",Aegunud teadet ei näidata.
+76,6. Juhendaja vaade,HTML,T076 Juhendaja pealeht,"ins() näitab 'Tere, [nimi]!' ja sakke: Ülevaade, Grupid, Tunnid, Logistika, Foorum.",Sakid on olemas.
+77,6. Juhendaja vaade,JavaScript,T077 Loo grupp,"Väli ja nupp 'Loo grupp' lisab D.groups massiivi { id, name, sids: [] }.",Uus grupp ilmub valikusse.
+78,6. Juhendaja vaade,JavaScript,T078 Lisa õpilasi gruppi,Märkeruudud kõigi õpilaste ees ja nupp 'Salvesta liikmed'. Üks õpilane on korraga ühes grupis.,Grupi liikmed salvestuvad.
+79,6. Juhendaja vaade,JavaScript,T079 Lisa uus õpilane koodiga,Nimi → nupp → genereeri kood ('UNI-' + 4 suvalist tähte/numbrit) ja lisa õpilane gruppi. Näita koodi juhendajale.,Uus õpilane saab koodi ja sellega saab sisse logida.
+80,6. Juhendaja vaade,JavaScript,T080 Saada teade grupile,Tekstiväli + 'Kehtib kuni' kuupäev + nupp. Teade lisatakse D.notices algusesse.,Õpilane näeb saadetud teadet.
+81,6. Juhendaja vaade,HTML,T081 Tee tunni ettevalmistuse vaade,"Juhendaja näeb tunnil lisaks: 'Kastis on' loend, 'Lisaks vaja' loend ja hoiatus (punane).",Kolm osa on tunni lehel.
+82,6. Juhendaja vaade,JavaScript,T082 Tee kasti tagastuse kontrollnimekiri,"Märkeruudud tagastatavate asjade jaoks. Mäleta, mis on märgitud.",Linnukesed jäävad alles.
+83,6. Juhendaja vaade,HTML,T083 Näita kinnitamist ootavaid töid,"Kaart: iga töö (ok === false) koos pildi, õpilase nime ja nuppudega 'Kinnita' ja 'Lükka tagasi'.",Ootel tööd on nimekirjas.
+84,6. Juhendaja vaade,JavaScript,T084 Kinnita või lükka tagasi,'Kinnita' paneb ok = true. 'Lükka tagasi' eemaldab töö. Näita teadet.,Kinnitatud töö ilmub grupi tööde juurde.
+85,6. Juhendaja vaade,HTML,T085 Tee tagasiside hüpikaken,Funktsioon modal(html) näitab kasti ekraani keskel tumeda taustaga ja 'Sulge' nupuga.,Hüpikaken avaneb ja sulgub.
+86,6. Juhendaja vaade,JavaScript,T086 Anna tööle tagasisidet,Hüpikaknas töö valik + tekstiväli. Salvesta töö fb-välja. Seda näeb ainult töö autor.,Õpilane näeb oma mapis juhendaja tagasisidet.
+87,6. Juhendaja vaade,HTML,T087 Näita esitatud töid tunni all,"Tunni lehel igale grupi õpilasele kaart: kas esitas, nupud Kinnita ja Tagasiside. Esitamata õpilane on hall kast.","Juhendaja näeb, kes on esitanud."
+88,6. Juhendaja vaade,HTML,T088 Õpilase leht: ülevaade,"Funktsioon stuPage(id): nimi, kood, grupp, foto luba, protsent ja ← Tagasi gruppi. Gruppide tabelis õpilase nimi on nupp, mis avab selle.",Õpilase lehele saab minna ja tagasi tulla.
+89,6. Juhendaja vaade,JavaScript,T089 Õpilase lehel: märgi tund läbituks,"Iga tunni ees märkeruut, mis lisab/eemaldab id õpilase done-massiivist. Protsent uueneb.",Märkimine muudab protsenti.
+90,6. Juhendaja vaade,HTML,T090 Õpilase lehel: tööd ja tagasiside,"Õpilase töökaardid, enesetagasiside, Kinnita/Lükka tagasi ja tagasiside väli koos 'Salvesta'.",Kõik õpilase tööd on ühel lehel.
+91,6. Juhendaja vaade,JavaScript,T091 Õpilase lehel: anna ja võta märke,Valik + 'Anna märk'. Saadud märgil on × eemaldamiseks.,Märk ilmub õpilase mappi.
+92,6. Juhendaja vaade,JavaScript,T092 Õpilase lehel: privaatne märkus,"Tekstiväli, mis salvestatakse õpilase note-väljale. Õpilane ega grupp seda ei näe.",Märkus on alles ka pärast lehe vahetamist.
+93,6. Juhendaja vaade,HTML,T093 Tee foorum,Teema valik (üldine või tund) + postitused vastustega + uue vestluse väli. Õpilased foorumit ei näe.,Juhendajad saavad omavahel kirjutada.
+94,6. Juhendaja vaade,HTML,T094 Tee 'Kirjuta korraldajale',Üks tekstiväli ja nupp; sõnum läheb D.messages massiivi.,Administraator näeb sõnumit.
+95,6. Juhendaja vaade,HTML,T095 Näita tunniplaani ja pakke,"Tabel: kuupäev, tund, pakk (staatus). Omniva kood on ainult juhendajale.",Tabel on Logistika sakil.
+96,7. Administraatori vaade,HTML,T096 Administraatori pealeht,"adm() näitab arve (juhendajaid, gruppe, õpilasi, tunde) kaartidena.",Arvud on õiged.
+97,7. Administraatori vaade,JavaScript,T097 Loo juhendaja konto,"Nimi, e-post, kool, ajutine parool → lisa D.instructors. (Päris e-kirja ei saada.)",Uus juhendaja on tabelis.
+98,7. Administraatori vaade,JavaScript,T098 Peata ja anna tagasi juhendaja ligipääs,Nupp tabelis muudab on-välja true/false. Peatatud juhendaja ei saa sisse.,Peatatud juhendaja kood ei tööta.
+99,7. Administraatori vaade,HTML,T099 Tee tunni muutmise vorm,"Iga tund <details>: nimi, eesmärk, programm. Nupp 'Salvesta'.",Muudatus näitub tunni lehel.
+100,7. Administraatori vaade,JavaScript,T100 Muuda õpiväljundeid ja samme,Tekstikast: üks rida = üks väljund/samm. Salvestamisel lõika ridadeks (split('\n')).,Väljundite loend muutub õpilase vaates.
+101,7. Administraatori vaade,HTML,T101 Tee rotatsiooni tabel,"D.rotation: { lid, ins, date, status }. Tabel kuupäeva, tunni, juhendaja ja staatusega.",Tabel on näha.
+102,7. Administraatori vaade,JavaScript,T102 Muuda rotatsiooni,Tabelis <select> juhendaja ja kuupäeva jaoks. Muudatus kirjutub andmesse.,Juhendaja tunniplaan muutub.
+103,7. Administraatori vaade,JavaScript,T103 Loo pakk rotatsiooni reast,Nupp 'Loo pakk' lisab D.boxes kirje samale tunnile ja juhendajale.,Pakk ilmub Logistikasse.
+104,7. Administraatori vaade,HTML,T104 Tee logistika tabel,"Pakid: staatus, postitatud, jõuab, edasi saata, Omniva kood. Väljad on muudetavad.",Muudatused salvestuvad.
+105,7. Administraatori vaade,HTML,T105 Tee juhendajate ülesanded,"Ülesanne + punktide loend (üks rida = üks punkt). Juhendaja märgib linnukesed, administraator näeb edenemist.",Edenemine on administraatorile nähtav.
+106,7. Administraatori vaade,JavaScript,T106 Tee märkide kataloog,"Näita kõiki märke, lisa valik 'Jaga märk õppijale'.",Märk jõuab õpilase mappi.
+107,7. Administraatori vaade,HTML,T107 Tee postkast,Näita juhendajate sõnumeid ja nuppu 'Märgi loetuks'. Ülal olgu lugemata sõnumite arv.,Loetud ja lugemata on eristatavad.
+108,7. Administraatori vaade,HTML,T108 Tee laagri haldus,"Laagri info, ajakava, ruumid (juhendaja + õpilased) ja registreeringute tabel.",Kõik neli osa on nähtavad.
+109,8. Märgid ja tunnistus,JavaScript,T109 Loo märkide andmed,"D.badges: [{ id, name, icon }]. Vähemalt 5 märki (nt Elektrik ⚡, Robotiehitaja 🤖).",Märgid on andmes.
+110,8. Märgid ja tunnistus,HTML,T110 Näita märke õpilase mapis,"Saadud märk on värviline, saamata on hall ('veel saamata').",Märgid on kahes olekus.
+111,8. Märgid ja tunnistus,JavaScript,T111 Arvuta edenemise protsent,"pct(s) = läbitud tunde / kõiki tunde × 100, ümardatud. Kontrolli 3 näitega.",pct tagastab õige arvu.
+112,8. Märgid ja tunnistus,JavaScript,T112 Kontrolli 80% reeglit,"elig(s) tagastab true, kui pct(s) ≥ 80. Tunnistuse nupp on enne seda keelatud (disabled).",Nupp aktiveerub õigel hetkel.
+113,8. Märgid ja tunnistus,CSS,T113 Kujunda tunnistus,"HTML-kaart: logo, pealkiri 'TUNNISTUS', õpilase nimi, tekst, allkirja joon. Kasuta kena raami.",Tunnistus näeb ilus välja.
+114,8. Märgid ja tunnistus,JavaScript,T114 Lisa tunnistusele õpiväljundid,Koonda läbitud tundide õpiväljundid ilma kordusteta (new Set) ja näita loendina. Lisa märgid.,Loend on õige.
+115,8. Märgid ja tunnistus,CSS,T115 Tee tunnistuse prindivaade,"@media print: peida kõik peale tunnistuse, A4 formaat. Lisa nupp 'Prindi' (window.print()).",Eelvaates on ainult tunnistus.
+116,9. Andmete salvestamine,JavaScript,T116 Salvesta andmed localStorage'i,"Funktsioon save(): localStorage.setItem('unicorn', JSON.stringify(D)). Kutsu pärast iga muudatust.",Lehel on andmed pärast värskendamist.
+117,9. Andmete salvestamine,JavaScript,T117 Lae andmed lehe avamisel,"Lehe alguses: kui localStorage'is on 'unicorn', pane see D väärtuseks (JSON.parse).",Sinu muudatused ei kao.
+118,9. Andmete salvestamine,JavaScript,T118 Lisa 'Lähtesta demo' nupp,Nupp kustutab localStorage võtme ja laadib lehe uuesti. Küsi kinnitust enne.,Algandmed tulevad tagasi.
+119,9. Andmete salvestamine,Testimine,T119 Kontrolli salvestust,"Esita töö, värskenda lehte ja vaata, kas töö on alles. Kirjuta tulemus taski kommentaari.",Tulemus on kommentaaris.
+120,10. Ilme ja ligipääsetavus,CSS,T120 Tee tume režiim,"@media (prefers-color-scheme: dark): muuda :root värvimuutujaid. Kontrolli, et tekst on loetav.",Tume leht on loetav.
+121,10. Ilme ja ligipääsetavus,CSS,T121 Kohanda mobiilile,"Ava F12 → seadme ikoon. Lisa @media (max-width: 700px) reeglid: tabelid scrollivad, nupud on suuremad.",Telefoni laiuses ei ole horisontaalset kerimist.
+122,10. Ilme ja ligipääsetavus,Testimine,T122 Kontrolli kontrasti,Kasuta kontrastikontrolli (nt WebAIM Contrast Checker). Tekst/taust peab olema vähemalt 4.5:1.,Kõik tekstivärvid läbivad.
+123,10. Ilme ja ligipääsetavus,HTML,T123 Tee leht klaviatuuriga kasutatavaks,Tab-klahviga peab saama kõigi nuppudeni. Lisa nähtav :focus-stiil.,Saad kogu lehe läbi Tab-klahviga.
+124,10. Ilme ja ligipääsetavus,HTML,T124 Lisa piltidele alt-tekstid,"Igale <img> alt-atribuut, mis kirjeldab pilti. Dekoratiivsele alt="""".",Ühelgi pildil ei ole alt puudu.
+125,11. Testimine ja avaldamine,Testimine,T125 Tee testplaan,Tabel: roll | tegevus | oodatud tulemus | läbis? Vähemalt 20 rida (nt 'Õpilane lisab töö → ilmub kinnitamist ootavate hulka').,doc/testplaan.md on olemas.
+126,11. Testimine ja avaldamine,Testimine,T126 Testi õpilase teekonda,Logi õpilasena sisse ja tee kõik testplaani õpilase read läbi. Märgi tulemused.,Tulemused on tabelis.
+127,11. Testimine ja avaldamine,Testimine,T127 Testi juhendaja teekonda,"Sama juhendajana: grupp, kinnitus, tagasiside, õpilase leht.",Tulemused on tabelis.
+128,11. Testimine ja avaldamine,Testimine,T128 Testi administraatori teekonda,"Sama administraatorina: konto, tund, rotatsioon, pakk.",Tulemused on tabelis.
+129,11. Testimine ja avaldamine,Testimine,T129 Parandage leitud vead,Iga viga on eraldi GitHubi issue sildiga bug. Paranda üks ja sulge issue commit'is ('Fixes #12').,Vähemalt 5 viga on parandatud.
+130,11. Testimine ja avaldamine,Testimine,T130 Küsi teiselt meeskonnalt tagasisidet,"Anna lehe link teisele meeskonnale. Palu neil lahendada 3 ülesannet (nt 'Lisa töö'). Vaata, kus nad takerduvad.",Tagasiside on kirjas.
+131,11. Testimine ja avaldamine,Git ja GitHub,T131 Avalda leht GitHub Pagesis,"Settings → Pages → Branch: main. Oota minut. Ava link ja proovi, kas kõik töötab (pildid, font, logimine).",Avalik link töötab.
+132,12. Esitlus ja refleksioon,Dokumentatsioon,T132 Kirjuta README,"Kirjelda: mis see on, kuidas käivitada, demo-koodid, tehnoloogiad, meeskonna nimed. Lisa ekraanipilt.",README on valmis.
+133,12. Esitlus ja refleksioon,Dokumentatsioon,T133 Tee 5-minutiline esitlus,"Slaidid: probleem, lahendus, demo, mida õppisime. Harjuta kellaga.",Esitlus mahub 5 minutisse.
+134,12. Esitlus ja refleksioon,Dokumentatsioon,T134 Kirjuta refleksioon,"Vasta kirjalikult: mis õnnestus, mis oli raske, mida teeksin teisiti, mida ma õppisin gitist ja programmeerimisest.",Fail doc/refleksioon.md on hoidlas.
